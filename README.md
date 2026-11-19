@@ -6,9 +6,9 @@
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8a5cf6.svg)](https://agentskills.io)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-d97757.svg)](https://docs.claude.com/en/docs/claude-code/skills)
 
-**An AI agent skill that writes Seedance 2.5 video prompts for [Higgsfield](https://higgsfield.ai).** Describe an idea, attach reference photos or a TikTok you want to recreate, and your agent returns a ready-to-paste prompt. The answer includes the `@Image` reference mapping, the settings to pick and fixes for when a generation fails.
+**A Claude Code skill for Higgsfield AI video: it writes Seedance 2.5 video prompts for [Higgsfield](https://higgsfield.ai).** Describe an idea, attach reference photos or a TikTok you want to recreate, and your agent returns a ready-to-paste prompt. The answer includes the `@Image` reference mapping, the settings to pick and fixes for when a generation fails.
 
-It works in **Claude Code**, **Codex**, **Cursor** and any agent that supports the open [Agent Skills](https://agentskills.io) (`SKILL.md`) format. A walkthrough is on [jutsustudio.com](https://jutsustudio.com/blog/seedance-prompt-skill/).
+It works in **Claude Code**, **Codex**, **Cursor** and any agent that supports the open [Agent Skills](https://agentskills.io) (`SKILL.md`) format. A walkthrough is on [jutsustudio.com](https://jutsustudio.com/blog/seedance-prompt-skill/). To generate the video from Claude Code as well, pair it with the `jutsu` MCP server bundled with [Jutsu Studio](https://github.com/jutsuhq/jutsu-studio).
 
 - [Install](#install)
 - [Example](#example)
